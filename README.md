@@ -5,6 +5,8 @@ This project is a custom-engineered voltage doubler (charge pump) designed to po
 
 The final result is a highly stable, load-bearing power plant that runs completely cool to the touch and delivers a rock-solid 20.3V under continuous motor load.
 
+https://github.com/user-attachments/assets/95fc976f-a5b3-4f49-ae80-ae7791b8c724
+
 ## Component List
 
 ### Logic & Control
